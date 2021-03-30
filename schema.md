@@ -48,8 +48,8 @@
 | `name`           | string    | null: false, presence: true, unique  |   |   |
 | `genre`           | string    | presence: true               |   |   |
 | `bio`        | text   | presence: true               |   |   |
-| `artist_album_id`       | integer   | prescence: true              |   |   |
-| `artist_song_id`   | integer   | presence: true               |   |   |
+| `artist_albums_id`       | integer   | prescence: true              |   |   |
+| `artist_songs_id`   | integer   | presence: true               |   |   |
 
 - artist_album_id references artist
 - album_song_id references album
