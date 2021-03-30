@@ -1,6 +1,6 @@
 # users
 
-| **column**        | data type | details                                |   |   |
+| **columns**        | data type | details                                |   |   |
 |-------------------|-----------|----------------------------------------|---|---|
 | `username`        | string    | not null, unique: true, presence: true |   |   |
 | `password`        | string    | not null, presence: true               |   |   |
