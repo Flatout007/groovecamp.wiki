@@ -14,9 +14,10 @@
 |---------------|-----------|------------------------------|---|---|
 | `title`       | string    | null: false, presence: true  |   |   |
 | `new_release` | boolean   | inclusion in:{[true, false]} |   |   |
-| `genre`      | string    | presence: true               |   |   |
+| `genre`       | string    | presence: true               |   |   |
 | `artist_id`   | integer   | presence: true               |   |   |
 | `song_id`     | integer   | presence: true               |   |   |
+|`user_albums_id`| integer | presence: true             |   |   |
 
 # songs
 | **columns**       | data type | details                      |   |   |
