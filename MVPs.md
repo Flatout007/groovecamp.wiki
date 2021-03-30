@@ -17,7 +17,7 @@
 - Users can upload songs
 - Users can download songs
 
-## 5. Search
+## 6. Search
 - Users can search for songs based on keywords
 - Users can search for albums based on keywords
 - Users can search for an artist based on keywords
