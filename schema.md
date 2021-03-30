@@ -22,7 +22,7 @@
 
 - artist_id references artist
 - song_id references songs
-- user_albums_id references albums
+- user_albums_id references users
 
 
 # songs
