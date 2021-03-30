@@ -10,7 +10,7 @@
 - Includes a bio about the author
 
 ## 4. Song Player
-- User can play songs from the window
+- Users can play songs from the window
 - Includes media actions(play, pause, etc..)
 
 ## 5. Upload/download songs 
