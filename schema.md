@@ -19,8 +19,8 @@
 | `artist_id`   | integer   | presence: true               |   |   |
 | `song_id`     | integer   | presence: true               |   |   |
 |`user_albums_id`| integer | presence: true             |   |   |
--artist_id references artist
--song_id references song
+- artist_id references artist
+- song_id references song
 
 # songs
 | **columns**       | data type | details                      |   |   |
@@ -32,9 +32,9 @@
 | `album_id`        | integer   | presence: true               |   |   |
 | `artist_id`       | integer   | prescence: true              |   |   |
 | `user_songs_id`   | integer   | presence: true               |   |   |
--artist_id references artist
--user_songs_id references song
--album_id references album
+- artist_id references artist
+- user_songs_id references song
+- album_id references album
 
 
 # artist
@@ -45,6 +45,6 @@
 | `bio`        | text   | presence: true               |   |   |
 | `artist_album_id: integer`       | integer   | prescence: true              |   |   |
 | `artist_song_id`   | integer   | presence: true               |   |   |
--artist_album_id references artist
--album_song_id references album
+- artist_album_id references artist
+- album_song_id references album
  
