@@ -51,6 +51,6 @@
 | `artist_albums_id`       | integer   | prescence: true              |   |   |
 | `artist_songs_id`   | integer   | presence: true               |   |   |
 
-- artist_albums_id references artist
-- album_songs_id references album
+- artist_albums_id references albums
+- artist_songs_id references songs
  
