@@ -8,6 +8,8 @@
 | `password_digest` | string    | not null, presence: true               |   |   |
 | `session_token`   | string    | not null, presence: true               |   |   |
 
+# albums
+
 | **columns**   | data type | details                      |   |   |
 |---------------|-----------|------------------------------|---|---|
 | `title`       | string    | null: false, presence: true  |   |   |
