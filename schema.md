@@ -26,5 +26,5 @@
 | `release_date`    | date      | presence: true               |   |   |
 | `genre`           | string    | presence: true               |   |   |
 | `user_songs_id`   | integer   | presence: true               |   |   |
-| `album_artist_id` | integer   | presence: true               |   |   |
+| `album_id`        | integer   | presence: true               |   |   |
 | `artist_id`       | integer   | prescence: true              |   |   |
