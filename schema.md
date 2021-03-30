@@ -30,7 +30,7 @@
 | `artist_id`       | integer   | prescence: true              |   |   |
 | `user_songs_id`   | integer   | presence: true               |   |   |
 
-# Artist
+# artist
 | **columns**       | data type | details                      |   |   |
 |-------------------|-----------|------------------------------|---|---|
 | `name`           | string    | null: false, presence: true, unique  |   |   |
