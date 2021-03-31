@@ -22,7 +22,7 @@
 | `song_id`   | integer   | presence: true               |   |   |
 
 
-- artist_id references artist
+- artist_id references user
 - song_id references songs
 
 
@@ -36,7 +36,7 @@
 | `album_id`        | integer   | presence: true               |   |   |
 | `artist_id`       | integer   | prescence: true              |   |   |
 
-- artist_id references artist
+- artist_id references user
 - album_id references albums
 
 
