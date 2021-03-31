@@ -3,7 +3,7 @@
     entities:{
         users:{
             1:{id: 1, username: 'tim007', artistCheck: false},
-            10:{id: 1, username: 'Singing Banana', artistCheck: true}
+            10:{id: 10, username: 'Singing Banana', artistCheck: true}
         },
         albums:{
             1:{ title: 'War On Bananas', 
