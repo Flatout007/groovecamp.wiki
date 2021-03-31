@@ -16,6 +16,7 @@
 |---------------|-----------|------------------------------|---|---|
 | `title`       | string    | null: false, presence: true  |   |   |
 | `duration`           | string    | presence: true               |   |   |
+| `release_date`    | date      | presence: true               |   |   |
 | `genre`       | string    | presence: true               |   |   |
 | `artist_id`   | integer   | presence: true               |   |   |
 | `song_id`     | integer   | presence: true               |   |   |
