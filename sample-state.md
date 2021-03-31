@@ -48,5 +48,6 @@
         login: ["Incorrect username/password combination"],
         search: ["Could not find what you were looking for"],
     }
+   }
  }
 ```
