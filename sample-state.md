@@ -1,6 +1,5 @@
 ```es6
 {   
-  
  entities:{
         users:{
             1:{id: 1, username: 'tim007', artistCheck: false},
