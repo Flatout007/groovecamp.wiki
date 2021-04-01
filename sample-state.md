@@ -7,14 +7,14 @@
         },
         albums:{
             1:{ title: 'War On Bananas', 
-                duration: '7:00', 
+                duration: '57:00', 
                 release: '2000', 
                 genre: 'pop',
                 artist_id: [1,10],
                 //song_id: [1] //  => not sure if I need this
             },
             2:{ title: 'War On Apples', 
-            duration: '3:43', 
+            duration: '56:43', 
             release: '2000', 
             genre: 'pop',
             artist_id: [1],
@@ -23,14 +23,14 @@
         },
         songs:{
             1:{ title: 'bananas', 
-                duration: false, 
+                duration: '2:43', 
                 release: '2000', 
                 genre: 'pop',
                 artist_id: [1],
                 album_id: [1]
             },
             2:{ title: 'apples', 
-            duration: false, 
+            duration: 3:01, 
             release: '2000', 
             genre: 'pop',
             artist_id: [10],
