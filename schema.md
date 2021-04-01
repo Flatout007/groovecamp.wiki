@@ -16,7 +16,7 @@
 |---------------|-----------|------------------------------|---|---|
 | `title`       | string    | null: false, presence: true  |   |   |
 | `duration`           | string    | presence: true               |   |   |
-| `release_date`    | date      | presence: true               |   |   |
+| `release`    | string      | presence: true               |   |   |
 | `genre`       | string    | presence: true               |   |   |
 | `artist_id`   | integer   | presence: true               |   |   |
 | `song_id`   | integer   | presence: true               |   |   |
@@ -30,7 +30,7 @@
 | **columns**       | data type | details                      |   |   |
 |-------------------|-----------|------------------------------|---|---|
 | `title`           | string    | null: false, presence: true  |   |   |
-| `release_date`    | date      | presence: true               |   |   |
+| `release`    | string     | presence: true               |   |   |
 | `duration`           | string    | presence: true               |   |   |
 | `genre`           | string    | presence: true               |   |   |
 | `album_id`        | integer   | presence: true               |   |   |
