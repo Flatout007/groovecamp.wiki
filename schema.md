@@ -5,7 +5,7 @@
 | `username`        | string    | not null, unique: true, presence: true |   |   |
 | `password_digest` | string    | not null, presence: true               |   |   |
 | `session_token`   | string    | not null, presence: true               |   |   |
-| `artist_check`   | boolean    | not null, presence: true               |   |   |
+| `blue_check`   | boolean    | not null, presence: true               |   |   |
 
 - index on username, unique: true
 - index on session_token, unique: true
