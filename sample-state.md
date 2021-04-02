@@ -10,31 +10,32 @@
                 duration: '57:00', 
                 release: '2000', 
                 genre: 'pop',
-                artist_id: [1,10],
-                //song_id: [1] //  => not sure if I need this
+                artist_id: 1,
+                songIds: [1] 
             },
             2:{ title: 'War On Apples', 
             duration: '56:43', 
             release: '2000', 
             genre: 'pop',
-            artist_id: [1],
+            artist_id: 1,
+            songIds: [2] 
             }
-            //song_id: [1] // => not sure if I need this
+           
         },
         songs:{
             1:{ title: 'bananas', 
                 duration: '2:43', 
                 release: '2000', 
                 genre: 'pop',
-                artist_id: [1],
-                album_id: [1]
+                artist_id: 1,
+                album_id: 1
             },
             2:{ title: 'apples', 
             duration: 3:01, 
             release: '2000', 
             genre: 'pop',
-            artist_id: [10],
-            album_id: [2]
+            artist_id: 10,
+            album_id: 2
             }
         }
     },
