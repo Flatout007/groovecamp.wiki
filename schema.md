@@ -19,7 +19,7 @@
 | `release`    | string      | presence: true               |   |   |
 | `genre`       | string    | presence: true               |   |   |
 | `artist_id`   | integer   | presence: true               |   |   |
-| `song_id`   | integer   | presence: true               |   |   |
+
 
 
 - artist_id references user
