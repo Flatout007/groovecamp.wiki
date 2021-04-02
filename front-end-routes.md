@@ -1,25 +1,33 @@
-  # HTML 
 
-- ```GET /``` - ```StaticPagesController#root```
+# Frontend routes
 
-# API Endpoints
-# ```users```
-- ```GET /api/users``` -returns the users information
-- ```POST /api/users``` -sign up
+- ```/``` 
+   - ```Splash```
 
-# ```session```
-- ```GET /api/session``` -sign in
-- ```DELETE /api/session``` -sign out
+- ```/login``` 
+    - ```sessionForm``` 
 
-# ```albums```
-- ```GET /api/albums``` -returns all albums
-- ```GET /api/albums/:id```- shows a specific album
-- ```POST /api/albums```-create a new album
-- ```DELETE /api/albums/:id```- remove album from library
+- ```/signup```
+    - ```sessionForm``` 
 
-# ```songs```
-- ```GET /api/songs``` -returns all songs
-- ```GET /api/songs/:id```- shows a specific song
-- ```POST /api/songs```-create a new song
-- ```DELETE /api/songs/:id```- remove song from library
+- ```/feed``` 
+    - ```ArtistIndex``` 
+         - ```ArtistIndexItem```
+
+- ```/users/:userId```
+    - ```BioComponent``` 
+         - ```ArtistItemFigure```
+
+- ```/albums/new``` 
+    - ```AlbumForm``` 
+
+- ```/users/:userId/albums``` 
+    - ```ShowUsersAlbums``` 
+        
+- ```/songs/new``` 
+    - ```SongForm``` 
+
+- ```/users/:userId/songs``` 
+    - ```ShowUsersSongs```    
+
 
