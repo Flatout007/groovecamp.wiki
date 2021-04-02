@@ -10,7 +10,11 @@
 - ```/signup```
     - ```sessionForm``` 
 
-- ```/feed``` 
+- ```/album/:id``` 
+    - ```AlbumIndex``` 
+         - ```AlbumIndexItem```
+
+- ```/artist/:id``` 
     - ```ArtistIndex``` 
          - ```ArtistIndexItem```
 
