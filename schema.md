@@ -37,6 +37,7 @@
 # songs
 | **columns**       | data type | details                      |   |   |
 |-------------------|-----------|------------------------------|---|---|
+| `id`        | integer    | not null, primary key |   |   |
 | `title`           | string    | not null|   |   |
 | `release`    | date     | not null              |   |   |
 | `duration`           | string    |    not null             |   |   |
