@@ -25,14 +25,14 @@
         songs:{
             1:{ title: 'bananas', 
                 duration: '2:43', 
-                release: '2000', 
+                release: 2000-10-06, 
                 genre: 'pop',
                 artist_id: 1,
                 album_id: 1
             },
             2:{ title: 'apples', 
             duration: 3:01, 
-            release: '2000', 
+            release: 2000-10-06, 
             genre: 'pop',
             artist_id: 10,
             album_id: 2
