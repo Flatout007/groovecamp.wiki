@@ -11,16 +11,12 @@
     - ```sessionForm``` 
 
 - ```/album/:id``` 
-    - ```AlbumIndex``` 
-         - ```AlbumIndexItem```
-
-- ```/artist/:id``` 
-    - ```ArtistIndex``` 
-         - ```ArtistIndexItem```
+         - ```AlbumShowComponent```
 
 - ```/users/:userId```
     - ```BioComponent``` 
-         - ```ArtistItemFigure```
+         - ```ArtistFigure```
+          - ```ArtistShowComponent```
 
 - ```/albums/new``` 
     - ```AlbumForm``` 
