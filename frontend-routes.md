@@ -8,7 +8,7 @@
 - ```/signup```
     - ```sessionForm``` 
 - ```/album/:id``` 
-         - ```AlbumShowComponent```
+       - ```AlbumShowComponent```
 - ```/users/:userId```
     - ```BioComponent``` 
          - ```ArtistFigure```
