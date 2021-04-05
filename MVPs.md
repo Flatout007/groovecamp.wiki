@@ -1,5 +1,5 @@
-BandCamp is a website where artists can listen to, promote and sell their music. Alternatively, non-artists can 
-buy, listen, and collect songs.
+BandCamp is a website where artists can listen, organize, promote and sell their music. Alternatively, non-artists can 
+buy, listen, and collect music.
 
 ## 1. Hosting on Heroku (04/03/2021)
 
