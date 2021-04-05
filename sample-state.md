@@ -8,14 +8,14 @@
         albums:{
             1:{ title: 'War On Bananas', 
                 duration: '57:00', 
-                release: '2000', 
+                release: 2000-10-06, 
                 genre: 'pop',
                 artist_id: 1,
                 songIds: [1] 
             },
             2:{ title: 'War On Apples', 
             duration: '56:43', 
-            release: '2000', 
+            release: 2000-10-06, 
             genre: 'pop',
             artist_id: 1,
             songIds: [2] 
