@@ -20,12 +20,13 @@
 | `duration`           | string    | not null              |   |   |
 | `release`    | date      | not null              |   |   |
 | `genre`       | string    | not null            |   |   |
-| `artist_id`   | integer   | presence: true, foreign key               |   |   |
+| `artist_id`   | integer   | null false, indexed foreign key               |   |   |
+| `song_ids`   | array of integers   | null false, indexed foreign key               |   |   |
 
 
 
-- artist_id references user
-- song_id references songs
+- indexed on artist_id, references user
+- indexed on song_ids, references songs
 
 
 # songs
@@ -33,13 +34,13 @@
 |-------------------|-----------|------------------------------|---|---|
 | `title`           | string    | not null|   |   |
 | `release`    | date     | not null              |   |   |
-| `duration`           | string    |                |   |   |
+| `duration`           | string    |    not null             |   |   |
 | `genre`           | string    | not null              |   |   |
-| `album_id`        | integer   |  not null, foreign key             |   |   |
-| `artist_id`       | integer   |   not null, foreign key         |   |   |
+| `album_id`        | integer   |  not null, indexed, foreign key             |   |   |
+| `artist_id`       | integer   |   not null, indexed, foreign key         |   |   |
 
-- artist_id references user
-- album_id references albums
+- indexed on artist_id, references user
+- indexed on album_id, references albums
 
 
 
