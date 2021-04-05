@@ -1,3 +1,3 @@
 # Welcome to the GrooveCamp wiki!
 
-GrooveCamp Live
+url GrooveCamp Live
