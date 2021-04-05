@@ -1,3 +1,3 @@
-# Welcome to the Groove-Camp wiki!
+# Welcome to the GrooveCamp wiki!
 
 www.groovecamp.com
