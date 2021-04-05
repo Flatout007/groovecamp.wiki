@@ -5,11 +5,11 @@
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (Upload/download songs)
 
-## 3. Artist page (04/08/2021, 3 days)
+## 3. Artist page (04/08/2021, 2 days)
 - Every artist has their own page
 - Includes a bio about the author
 
-## 4. Song Player (04/11/2021, 3 days)
+## 4. Song Player (04/11/2021, 2 days)
 - Users can play songs from the window
 - Includes media actions(play, pause, etc..)
 
