@@ -7,12 +7,13 @@
     - ```sessionForm``` 
 - ```/signup```
     - ```sessionForm``` 
-- ```/album/:id``` 
-       - ```AlbumShowComponent```
+- ```/album/:id```
+     - ```AlbumFigure```
+       - ```ArtistShowComponent``` 
 - ```/users/:userId```
-    - ```BioComponent``` 
-         - ```ArtistFigure```
-          - ```ArtistShowComponent```
+    - ```Biography``` 
+     - ```ArtistFigure```
+       - ```ArtistShowComponent```
 - ```/albums/new``` 
     - ```AlbumForm``` 
 - ```/users/:userId/albums``` 
