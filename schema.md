@@ -20,8 +20,8 @@
 | `duration`           | string    | not null              |   |   |
 | `release`    | date      | not null              |   |   |
 | `genre`       | string    | not null            |   |   |
-| `artist_id`   | integer   | null false, indexed foreign key               |   |   |
-| `song_ids`   | array of integers   | null false, indexed foreign key               |   |   |
+| `artist_id`   | integer   | null false, indexed, foreign key               |   |   |
+| `song_ids`   | array of integers   | null false, indexed, foreign key               |   |   |
 
 
 
