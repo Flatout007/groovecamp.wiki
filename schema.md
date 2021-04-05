@@ -8,8 +8,8 @@
 | `session_token`   | string    | not null, indexed, unique               |   |   |
 | `blue_check`   | boolean    | not null               |   |   |
 
-- index on username, unique: true
-- index on session_token, unique: true
+- indexed on username, unique: true
+- indexed on session_token, unique: true
 
 # albums
 
