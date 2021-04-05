@@ -1,3 +1,6 @@
+BandCamp is a website where artists can listen to, promote and sell their music. Alternatively, non-artists can 
+buy, listen, and collect songs.
+
 ## 1. Hosting on Heroku (04/03/2021)
 
 ## 2. New account creation, login, and guest/demo login (04/06/2021, 2 days)
