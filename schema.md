@@ -2,10 +2,11 @@
 
 | **columns**        | data type | details                                |   |   |
 |-------------------|-----------|----------------------------------------|---|---|
-| `username`        | string    | not null, unique: true, presence: true |   |   |
-| `password_digest` | string    | not null, presence: true               |   |   |
-| `session_token`   | string    | not null, presence: true               |   |   |
-| `blue_check`   | boolean    | not null, presence: true               |   |   |
+| `id`        | integer    | not null, primary key |   |   |
+| `username`        | string    | not null, indexed, unique |   |   |
+| `password_digest` | string    | not null               |   |   |
+| `session_token`   | string    | not null, indexed, unique               |   |   |
+| `blue_check`   | boolean    | not null               |   |   |
 
 - index on username, unique: true
 - index on session_token, unique: true
@@ -14,11 +15,12 @@
 
 | **columns**   | data type | details                      |   |   |
 |---------------|-----------|------------------------------|---|---|
-| `title`       | string    | null: false, presence: true  |   |   |
-| `duration`           | string    | presence: true               |   |   |
-| `release`    | date      | presence: true               |   |   |
-| `genre`       | string    | presence: true               |   |   |
-| `artist_id`   | integer   | presence: true               |   |   |
+| `id`        | integer    | not null, primary key |   |   |
+| `title`       | string    | not null  |   |   |
+| `duration`           | string    | not null              |   |   |
+| `release`    | date      | not null              |   |   |
+| `genre`       | string    | not null            |   |   |
+| `artist_id`   | integer   | presence: true, foreign key               |   |   |
 
 
 
@@ -29,12 +31,12 @@
 # songs
 | **columns**       | data type | details                      |   |   |
 |-------------------|-----------|------------------------------|---|---|
-| `title`           | string    | null: false, presence: true  |   |   |
-| `release`    | date     | presence: true               |   |   |
-| `duration`           | string    | presence: true               |   |   |
-| `genre`           | string    | presence: true               |   |   |
-| `album_id`        | integer   | presence: true               |   |   |
-| `artist_id`       | integer   | prescence: true              |   |   |
+| `title`           | string    | not null|   |   |
+| `release`    | date     | not null              |   |   |
+| `duration`           | string    |                |   |   |
+| `genre`           | string    | not null              |   |   |
+| `album_id`        | integer   |  not null, foreign key             |   |   |
+| `artist_id`       | integer   |   not null, foreign key         |   |   |
 
 - artist_id references user
 - album_id references albums
