@@ -18,7 +18,6 @@
 - ```DELETE /api/albums/:id```- remove album from library
 
 # ```songs```
-- ```GET /api/songs``` -returns all songs
 - ```GET /api/songs/:id```- shows a specific song
 - ```POST /api/songs```-create a new song
 - ```DELETE /api/songs/:id```- remove song from library
