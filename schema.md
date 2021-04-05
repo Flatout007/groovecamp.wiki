@@ -24,14 +24,13 @@
 | `release`    | date      | not null              |   |   |
 | `genre`       | string    | not null            |   |   |
 | `artist_id`   | integer   | null false, indexed, foreign key               |   |   |
-| `song_ids`   | array of integers   | null false, indexed, foreign key               |   |   |
 | `created_at`   | datetime   | not null               |   |   |
 | `updated_at`   | datetime   | not null               |   |   |
 
 
 
 - indexed on artist_id, references user
-- indexed on song_ids, references songs
+
 
 
 # songs
