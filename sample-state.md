@@ -10,14 +10,14 @@
                 duration: '57:00', 
                 release: 2000-10-06, 
                 genre: 'pop',
-                artist_id: 1,
+                artistId: 1,
                 songIds: [1] 
             },
             2:{ title: 'War On Apples', 
             duration: '56:43', 
             release: 2000-10-06, 
             genre: 'pop',
-            artist_id: 1,
+            artistId: 1,
             songIds: [2] 
             }
            
@@ -27,15 +27,15 @@
                 duration: '2:43', 
                 release: 2000-10-06, 
                 genre: 'pop',
-                artist_id: 1,
-                album_id: 1
+                artistId: 1,
+                albumId: 1
             },
             2:{ title: 'apples', 
             duration: 3:01, 
             release: 2000-10-06, 
             genre: 'pop',
-            artist_id: 10,
-            album_id: 2
+            artistId: 10,
+            albumId: 2
             }
         }
     },
