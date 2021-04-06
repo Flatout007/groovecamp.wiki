@@ -9,7 +9,7 @@
     - ```sessionForm``` 
 - ```/album/:id```
      - ```AlbumFigure```
-       - ```ArtistShowComponent``` 
+       - ```AlbumShowComponent``` 
 - ```/users/:userId```
     - ```Biography``` 
      - ```ArtistFigure```
